@@ -1,16 +1,6 @@
 <div id="touch_id-tab"></div>
 
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/touch_id/touch_id" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/touch_id/touch_id_report" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
-<h2><i class="fa fa-fingerprint"></i> <span data-i18n="touch_id.touch_id"></span></h2>
+<h2><span data-i18n="touch_id.touch_id"></span></h2>
 <div id="touch_id-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
 

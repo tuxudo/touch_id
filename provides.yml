@@ -1,4 +1,3 @@
-icon: fa-fingerprint
 client_tabs:
     touch_id-tab:
         view: touch_id_tab
