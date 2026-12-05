@@ -7,5 +7,8 @@
     "timeout": "Unlock Timeout",
     "match_timeout": "Match Timeout",
     "passcode_input_timeout": "Passcode Input Timeout",
-    "fingerprints": "Enrolled Fingerprints"
+    "fingerprints": "Enrolled Fingerprints",
+    "no_fingerprints": "No fingerprints",
+    "fingerprint_one": "1 fingerprint",
+    "fingerprint_other": "__count__ fingerprints"
 }

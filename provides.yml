@@ -2,6 +2,7 @@ client_tabs:
     touch_id-tab:
         view: touch_id_tab
         i18n: touch_id.touch_id
+        badge: touch_id-cnt
 listings:
     touch_id:
         view: touch_id_listing

@@ -2,9 +2,15 @@ type: button
 widget_id: touch_id_fingerprints-widget
 api_url: /module/touch_id/get_touch_id_fingerprints
 i18n_title: touch_id.fingerprints
+i18n_tooltip: "Green: fingerprints enrolled. Red: none."
 listing_link: /show/listing/touch_id/touch_id
-icon: fa-hand-pointer-o
+icon: fa-fingerprint
 buttons:
-  - label: fingerprints
-    i18n_label: touch_id.fingerprints
-    class: btn-info
+  - label: no
+    i18n_label: no
+    class: btn-danger
+    search_component: "No fingerprints"
+  - label: yes
+    i18n_label: yes
+    class: btn-success
+    search_component: fingerprints_yes

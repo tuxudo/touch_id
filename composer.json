@@ -1,5 +1,5 @@
 {
-  "license":"MIT",
-  "name":"tuxudo/touch_id",
-  "description":"Touch ID module for munkireport."
+    "license": "MIT",
+    "name": "tuxudo/touch_id",
+    "description": "Touch ID module for munkireport."
 }
